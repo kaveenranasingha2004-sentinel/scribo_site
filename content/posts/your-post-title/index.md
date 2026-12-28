@@ -26,7 +26,7 @@ IZ (Israel "IZ" Kamakawiwoʻole) ගේ "Over the Rainbow" ගීතය කො�
 
 1997 දී IZ මිය ගියේ ය. එහෙත් ඔහුගේ අව්‍යාජ ගීතය අදටත් ජීවත් වෙමින් දහසක් මිනිඋන් අවදි කරයි. එය මෙ හැන්දෑවේ දී මා ද අවදි කළේ ය.
 
-> Somewhere over the rainbow, way up high\
+>Somewhere over the rainbow, way up high\
  And the dreams that you dream of, once in a lullaby.\
  Somewhere over the rainbow, bluebirds fly\
  And the dreams that you dare to dream, really do come true.\
